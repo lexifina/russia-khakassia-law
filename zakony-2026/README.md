@@ -1,6 +1,6 @@
 # Republic of Khakassia: catalogue of the laws published in 2026 (facts only, no law text)
 
-Законы 2026 · 14 versions, from 2026-02-12 (latest in force: 2026-11-30) · <http://publication.pravo.gov.ru/documents/block/region19>
+Законы 2026 · 15 versions, from 2026-02-12 (latest in force: 2026-12-02) · <http://publication.pravo.gov.ru/documents/block/region19>
 
 | Provision | File | Changes | Last changed |
 | --- | --- | ---: | --- |
@@ -18,6 +18,7 @@
 | Закон № 101-ЗРХ | [101-zrkh.md](101-zrkh.md) | 1 | 2026-11-12 |
 | Закон № 102-ЗРХ | [102-zrkh.md](102-zrkh.md) | 1 | 2026-11-12 |
 | Закон № 103-ЗРХ | [103-zrkh.md](103-zrkh.md) | 1 | 2026-11-30 |
+| Закон № 104-ЗРХ | [104-zrkh.md](104-zrkh.md) | 1 | 2026-12-02 |
 | Закон № 11-ЗРХ | [11-zrkh.md](11-zrkh.md) | 1 | 2026-03-16 |
 | Закон № 12-ЗРХ | [12-zrkh.md](12-zrkh.md) | 1 | 2026-03-16 |
 | Закон № 13-ЗРХ | [13-zrkh.md](13-zrkh.md) | 1 | 2026-03-16 |
