@@ -6,7 +6,7 @@ How global-law measures how current every country is: [global-law FRESHNESS.md](
 
 ### Republic of Khakassia: Official Internet Portal of Legal Information (region19) · `russia/khakassia/acts`
 
-- The official source last read and every act held here checked against it: **2026-12-04 05:31 UTC**.
+- The official source last read and every act held here checked against it: **2026-12-05 05:44 UTC**.
 - Acts held here: 1 240; current at the source: 1 240; changed at the source since the version held here: 0; no longer at the source: 0.
 - Not published: 0 (—); with no reason: 0.
 
