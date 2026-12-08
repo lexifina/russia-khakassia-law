@@ -1,6 +1,6 @@
 # Republic of Khakassia: catalogue of the laws published in 2026 (facts only, no law text)
 
-Законы 2026 · 15 versions, from 2026-02-12 (latest in force: 2026-12-02) · <http://publication.pravo.gov.ru/documents/block/region19>
+Законы 2026 · 16 versions, from 2026-02-12 (latest in force: 2026-12-07) · <http://publication.pravo.gov.ru/documents/block/region19>
 
 | Provision | File | Changes | Last changed |
 | --- | --- | ---: | --- |
@@ -19,7 +19,19 @@
 | Закон № 102-ЗРХ | [102-zrkh.md](102-zrkh.md) | 1 | 2026-11-12 |
 | Закон № 103-ЗРХ | [103-zrkh.md](103-zrkh.md) | 1 | 2026-11-30 |
 | Закон № 104-ЗРХ | [104-zrkh.md](104-zrkh.md) | 1 | 2026-12-02 |
+| Закон № 105-ЗРХ | [105-zrkh.md](105-zrkh.md) | 1 | 2026-12-07 |
+| Закон № 106-ЗРХ | [106-zrkh.md](106-zrkh.md) | 1 | 2026-12-07 |
+| Закон № 107-ЗРХ | [107-zrkh.md](107-zrkh.md) | 1 | 2026-12-07 |
+| Закон № 108-ЗРХ | [108-zrkh.md](108-zrkh.md) | 1 | 2026-12-07 |
+| Закон № 109-ЗРХ | [109-zrkh.md](109-zrkh.md) | 1 | 2026-12-07 |
 | Закон № 11-ЗРХ | [11-zrkh.md](11-zrkh.md) | 1 | 2026-03-16 |
+| Закон № 110-ЗРХ | [110-zrkh.md](110-zrkh.md) | 1 | 2026-12-07 |
+| Закон № 111-ЗРХ | [111-zrkh.md](111-zrkh.md) | 1 | 2026-12-07 |
+| Закон № 112-ЗРХ | [112-zrkh.md](112-zrkh.md) | 1 | 2026-12-07 |
+| Закон № 113-ЗРХ | [113-zrkh.md](113-zrkh.md) | 1 | 2026-12-07 |
+| Закон № 114-ЗРХ | [114-zrkh.md](114-zrkh.md) | 1 | 2026-12-07 |
+| Закон № 115-ЗРХ | [115-zrkh.md](115-zrkh.md) | 1 | 2026-12-07 |
+| Закон № 116-ЗРХ | [116-zrkh.md](116-zrkh.md) | 1 | 2026-12-07 |
 | Закон № 12-ЗРХ | [12-zrkh.md](12-zrkh.md) | 1 | 2026-03-16 |
 | Закон № 13-ЗРХ | [13-zrkh.md](13-zrkh.md) | 1 | 2026-03-16 |
 | Закон № 14-ЗРХ | [14-zrkh.md](14-zrkh.md) | 1 | 2026-03-16 |
