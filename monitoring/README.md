@@ -4,18 +4,19 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Republic of Khakassia only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-09 15:28 UTC, Republic of Khakassia: Official Internet Portal of Legal Information (region19): 10 addresses read; 0 added, 0 changed, 0 removed; no change; 0 not published, 0 of them with no reason.
+**Last check:** 2026-12-10 00:20 UTC, Republic of Khakassia: Official Internet Portal of Legal Information (region19): 10 addresses read; 0 added, 0 changed, 0 removed; no change; 0 not published, 0 of them with no reason.
 
 ## Sources
 
 | Source | Folders | How often | Last successful check | Last result | State |
 | --- | --- | --- | --- | --- | --- |
-| [Republic of Khakassia: Official Internet Portal of Legal Information (region19)](http://publication.pravo.gov.ru/documents/block/region19) | `zakony-<year>/` | daily | 2026-12-09 15:28 UTC | no change | watched |
+| [Republic of Khakassia: Official Internet Portal of Legal Information (region19)](http://publication.pravo.gov.ru/documents/block/region19) | `zakony-<year>/` | daily | 2026-12-10 00:20 UTC | no change | watched |
 
 ## The last 30 days
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-10 00:20](checks/2026-12.md#ru-pravo-khakassia-20261210t002002z) | pravo-khakassia | 10 | 0 | 0 | 0 | 0 (0) | no change | — |
 | [2026-12-09 15:27](checks/2026-12.md#ru-pravo-khakassia-20261209t152746z) | pravo-khakassia | 10 | 0 | 0 | 0 | 0 (0) | no change | — |
 | [2026-12-08 05:37](checks/2026-12.md#ru-pravo-khakassia-20261208t053707z) | pravo-khakassia | 10 | 12 | 0 | 0 | 0 (0) | changes found | [2](https://github.com/lexifina/russia-khakassia-law/compare/5febb4b46098...5121c1f125f2) |
 | [2026-12-07 05:37](checks/2026-12.md#ru-pravo-khakassia-20261207t053754z) | pravo-khakassia | 10 | 0 | 0 | 0 | 0 (0) | no change | — |
