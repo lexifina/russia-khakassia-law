@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-11T15:08:12Z",
+ "generated": "2026-12-12T15:07:56Z",
  "latest": {
   "pravo-khakassia|russia/khakassia/acts": {
-   "attempt": 8,
+   "attempt": 9,
    "audit": null,
    "census": {},
-   "check_id": "ru-pravo-khakassia-20261211T150451Z",
+   "check_id": "ru-pravo-khakassia-20261212T150444Z",
    "commits": null,
    "corpus": "russia/khakassia/acts",
    "error": "RuntimeError: russia-khakassia-law: the builder's corpus.d could not be copied from the build machine",
-   "finished": "2026-12-11T15:04:52Z",
+   "finished": "2026-12-12T15:04:45Z",
    "flags": [],
    "gap": 0,
    "note": null,
@@ -29,7 +29,7 @@
    },
    "snapshot": null,
    "source": "pravo-khakassia",
-   "started": "2026-12-11T15:04:51Z",
+   "started": "2026-12-12T15:04:44Z",
    "unexplained": 0,
    "verify": null
   }
