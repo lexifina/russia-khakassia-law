@@ -4,7 +4,7 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Republic of Khakassia only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-17 15:05 UTC, Republic of Khakassia: Official Internet Portal of Legal Information (region19): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
+**Last check:** 2026-12-18 23:38 UTC, Republic of Khakassia: Official Internet Portal of Legal Information (region19): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
 
 ## Sources
 
@@ -16,6 +16,11 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-18 23:38](checks/2026-12.md#ru-pravo-khakassia-20261218t233856z) | pravo-khakassia | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-18 11:05](checks/2026-12.md#ru-pravo-khakassia-20261218t110512z) | pravo-khakassia | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-18 09:04](checks/2026-12.md#ru-pravo-khakassia-20261218t090451z) | pravo-khakassia | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-18 08:04](checks/2026-12.md#ru-pravo-khakassia-20261218t080449z) | pravo-khakassia | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-18 05:10](checks/2026-12.md#ru-pravo-khakassia-20261218t051054z) | pravo-khakassia | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-17 15:05](checks/2026-12.md#ru-pravo-khakassia-20261217t150503z) | pravo-khakassia | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-17 14:06](checks/2026-12.md#ru-pravo-khakassia-20261217t140651z) | pravo-khakassia | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-17 13:05](checks/2026-12.md#ru-pravo-khakassia-20261217t130514z) | pravo-khakassia | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
