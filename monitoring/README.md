@@ -4,7 +4,7 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Republic of Khakassia only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-22 15:05 UTC, Republic of Khakassia: Official Internet Portal of Legal Information (region19): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
+**Last check:** 2026-12-26 21:09 UTC, Republic of Khakassia: Official Internet Portal of Legal Information (region19): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
 
 ## Sources
 
@@ -16,6 +16,9 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-26 21:09](checks/2026-12.md#ru-pravo-khakassia-20261226t210957z) | pravo-khakassia | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-23 08:05](checks/2026-12.md#ru-pravo-khakassia-20261223t080500z) | pravo-khakassia | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-23 05:11](checks/2026-12.md#ru-pravo-khakassia-20261223t051106z) | pravo-khakassia | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-22 15:05](checks/2026-12.md#ru-pravo-khakassia-20261222t150509z) | pravo-khakassia | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-22 14:05](checks/2026-12.md#ru-pravo-khakassia-20261222t140509z) | pravo-khakassia | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-22 13:04](checks/2026-12.md#ru-pravo-khakassia-20261222t130455z) | pravo-khakassia | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
@@ -120,9 +123,6 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 | [2026-11-29 05:29](checks/2026-11.md#ru-pravo-khakassia-20261129t052958z) | pravo-khakassia | 10 | 0 | 0 | 0 | 0 (0) | no change | — |
 | [2026-11-28 05:36](checks/2026-11.md#ru-pravo-khakassia-20261128t053649z) | pravo-khakassia | 10 | 0 | 0 | 0 | 0 (0) | no change | — |
 | [2026-11-27 05:27](checks/2026-11.md#ru-pravo-khakassia-20261127t052756z) | pravo-khakassia | 10 | 0 | 0 | 0 | 0 (0) | no change | — |
-| [2026-11-26 05:32](checks/2026-11.md#ru-pravo-khakassia-20261126t053250z) | pravo-khakassia | 10 | 0 | 0 | 0 | 0 (0) | no change | — |
-| [2026-11-25 05:46](checks/2026-11.md#ru-pravo-khakassia-20261125t054627z) | pravo-khakassia | 12 | 0 | 0 | 0 | 0 (0) | no change | — |
-| [2026-11-24 13:51](checks/2026-11.md#ru-pravo-khakassia-20261124t135101z) | pravo-khakassia | 12 | 19 | 0 | 0 | 0 (0) | changes found | [3](https://github.com/lexifina/russia-khakassia-law/compare/87d719261a9d...6c1fa636775c) |
 
 ## Check it yourself
 
